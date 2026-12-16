@@ -79,3 +79,5 @@ See `00_System_Overview/Privacy_Boundary.md` for details.
 ## License
 
 MIT License — see [LICENSE](./LICENSE).
+
+[Project log](LOG.md) · [Contributor instructions](AGENTS.md)
