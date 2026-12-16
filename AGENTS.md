@@ -9,6 +9,6 @@ Read the [overview](README.md), [privacy boundary](00_System_Overview/Privacy_Bo
 
 ## Session handoff
 
-Codex and WorkBuddy share [LOG.md](LOG.md). Check the remote, active branch and working tree first. With a clean checkout, run `git pull --ff-only --no-overwrite-ignore` and read the latest entry. Preserve local changes and diverging commits.
+Codex and WorkBuddy share [LOG.md](LOG.md). Check the remote, active branch and working tree first. With a clean checkout, run `git fetch origin && git merge --ff-only --no-overwrite-ignore '@{u}'` and read the latest entry. Preserve local changes and diverging commits.
 
 For every change, append a `## timestamp with zone | agent | topic` entry covering files, rationale, checks, open items and next action. This repository is public. Omit machine identifiers, private context and credentials. Review the staged diff, commit the log with the change, push the current branch and verify its remote SHA. Report any sync failure.
