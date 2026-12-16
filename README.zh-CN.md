@@ -4,6 +4,12 @@
 
 一套本地优先的文件系统框架，用于构建、维护和演化个人 AI 数字分身。
 
+## 试用公开框架
+
+从[快速示例](Quick_Start_Example.zh-CN.md)和[虚构人物](examples/fictional-user/)开始。先读[隐私边界](00_System_Overview/Privacy_Boundary.zh-CN.md)，再到公开仓库之外建立个人副本。参与维护前请读 [AGENTS.md](AGENTS.md)。
+
+## 长期记录的内容
+
 它试图长期保存和调用一个人的：
 
 - 思考方式
@@ -59,10 +65,10 @@ AI 数字分身系统用本地文件系统作为权威源，解决这个问题�
 
 1. 阅读 `00_System_Overview/AI_Digital_Self_System.zh-CN.md`
 2. 将系统结构复制到你的本地文件系统
-3. 将个人日记、笔记、作品等输出内容提供给LLM生成自己的系统内核
+3. 在私有副本中编写自己的系统内核，使用模型前先核对数据处理范围
 4. 按月记录素材
 5. 按月度、季度、年度进行系统内核演化审查
-6. 使用配套提示词在你偏好的 AI 模型中运行系统
+6. 使用[配套提示词](00_System_Overview/Prompt_Collection.md)在你偏好的 AI 模型中运行系统
 
 ## 公开版与私人版边界
 

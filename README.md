@@ -4,6 +4,10 @@
 
 A local-first filesystem framework for building, maintaining, and evolving a personal AI digital self.
 
+## Try the public framework
+
+Start with the [quick example](Quick_Start_Example.md) and [fictional profile](examples/fictional-user/). Read the [privacy boundary](00_System_Overview/Privacy_Boundary.md) before creating your own copy outside this public repository. For contributions, follow [AGENTS.md](AGENTS.md).
+
 ## What is this?
 
 Most AI conversations are temporary. Context disappears. Memory is unstable. And deeper patterns of how a person thinks, judges, and creates are rarely preserved over time.
@@ -52,7 +56,7 @@ This project is probably **not** for:
 3. Write your own system kernel files
 4. Start recording material monthly
 5. Run periodic evolution reviews (monthly / quarterly / annual)
-6. Use the prompts in `Prompt_Collection.md` with your preferred AI model
+6. Use the prompts in [Prompt Collection](00_System_Overview/Prompt_Collection.md) with your preferred AI model
 
 ## Public vs private boundary
 
